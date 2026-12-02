@@ -1,0 +1,25 @@
+{
+  "id": "madou",
+  "name": "麻豆视频",
+  "version": "1.0.0",
+  "description": "麻豆视频站源 · 分类 · 搜索 · 多线路 M3U8 播放",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "94jd.me",
+    "www.94jd.me",
+    "91fc.me",
+    "www.91fc.me",
+    "91gc.me",
+    "www.91gc.me",
+    "*.cdn2020.com",
+    "23.225.11.173",
+    "aliyun.cctv05.com"
+  ],
+  "capabilities": ["search"],
+  "aliases": ["麻豆视频", "麻豆", "madou", "94jd.me", "91fc.me", "91gc.me"],
+  "baseUrl": "https://www.94jd.me",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true
+}
